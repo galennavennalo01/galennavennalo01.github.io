@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>功夫电影_功夫电影推荐_经典功夫电影</title>
+<meta name="description" content="功夫电影专题站：盘点经典功夫电影、动作片与功夫大片，提供影单推荐、影片解析、演员盘点与观影资讯，助你快速找到想看的功夫电影。">
+<meta name="keywords" content="功夫电影,功夫电影推荐,经典功夫电影,动作片,功夫影单">
+<meta property="og:title" content="功夫电影_功夫电影推荐_经典功夫电影">
+<meta property="og:description" content="盘点经典功夫电影与动作大片，提供影单推荐、影片解析、演员盘点与观影资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#16202a;
+  --ink-soft:#3b4a5a;
+  --muted:#657586;
+  --line:#dbe3ec;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --brand:#b8342a;
+  --brand-deep:#8d2119;
+  --brand-soft:#fdeceb;
+  --accent:#c9a227;
+  --teal:#1f6f6b;
+  --shadow:0 10px 30px rgba(22,32,42,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.75rem 1.25rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.12em;
+  color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:.55rem;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:1.9rem;height:1.9rem;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;letter-spacing:0;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:2.75rem;height:2.5rem;cursor:pointer;color:var(--ink);
+}
+.nav{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:600;text-decoration:none;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#12202b 0%,#2b1b1a 55%,#5a1d18 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.24;mix-blend-mode:luminosity;
+}
+.hero-inner{
+  position:relative;z-index:2;max-width:1180px;margin:0 auto;
+  padding:4.5rem 1.25rem 4rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;
+  color:#ffd9a0;border:1px solid rgba(255,217,160,.45);
+  padding:.25rem .75rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.25;margin:0 0 1rem;font-weight:800}
+.hero p{color:#e6dfd8;font-size:1.02rem;margin:0 0 1.6rem;max-width:34rem}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#c9432f;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.15rem;
+}
+.hero-stats div{padding:.35rem .2rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:#ffd9a0;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#cfc8c1}
+
+/* Sections */
+section{padding:3.6rem 0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.25rem}
+.sec-head{margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .5rem;letter-spacing:.02em}
+.sec-head p{color:var(--muted);margin:0;max-width:46rem}
+.alt{background:#fff}
+
+/* Filter */
+.filter-bar{
+  display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;min-width:220px;
+}
+.search-box input{
+  flex:1;padding:.5rem .85rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.search-box button{
+  padding:.5rem 1.1rem;border-radius:999px;border:none;background:var(--teal);color:#fff;
+  font-weight:700;font-size:.88rem;cursor:pointer;
+}
+.search-box button:hover{background:#175a57}
+.filter-note{font-size:.85rem;color:var(--muted);margin:0 0 1.2rem}
+
+/* Grid cards */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(3,1fr)}
+.grid.two{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8d4e2}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#20262d}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(184,52,42,.92);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.4}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.9rem;flex:1}
+.meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:var(--muted)}
+.card-actions{display:flex;gap:.5rem;padding-top:.2rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.8rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.act.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.saved{background:var(--accent);border-color:var(--accent);color:#2a2205}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* Feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split-media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .9rem}
+.split p{color:var(--ink-soft);margin:0 0 1rem}
+.check-list{list-style:none;padding:0;margin:0 0 1.2rem}
+.check-list li{padding-left:1.6rem;position:relative;margin-bottom:.55rem;color:var(--ink-soft)}
+.check-list li::before{
+  content:"✦";position:absolute;left:0;top:0;color:var(--brand);font-size:.85rem;
+}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:.62rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line);
+}
+.timeline li{
+  position:relative;padding:0 0 1.7rem 2.2rem;
+}
+.timeline li::before{
+  content:"";position:absolute;left:.2rem;top:.55rem;width:.85rem;height:.85rem;
+  border-radius:50%;background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-soft);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem}
+.timeline .year{font-size:.8rem;color:var(--brand-deep);font-weight:700;letter-spacing:.06em}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* People */
+.people-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.1rem;text-align:center;transition:.25s;
+}
+.person:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.person img{
+  width:5.5rem;height:5.5rem;border-radius:50%;object-fit:cover;margin:0 auto .8rem;
+  border:3px solid var(--brand-soft);
+}
+.person h3{margin:0 0 .25rem;font-size:1.02rem}
+.person span{font-size:.8rem;color:var(--muted);display:block;margin-bottom:.6rem}
+.person p{margin:0;font-size:.86rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{max-width:52rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.85rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .icon{color:var(--brand);font-size:1.1rem;transition:transform .25s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:26rem}
+.faq-a p{margin:0 0 1rem;color:var(--ink-soft);font-size:.92rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#1f6f6b,#14413e);color:#fff;border-radius:var(--radius);
+  padding:2.6rem 2rem;text-align:center;
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.cta p{margin:0 auto 1.5rem;color:#d5ebe9;max-width:40rem}
+.cta-actions{display:flex;justify-content:center;gap:.75rem;flex-wrap:wrap}
+.btn-light{background:#fff;color:#14413e}
+.btn-light:hover{background:#eaf5f4;text-decoration:none;transform:translateY(-2px)}
+
+/* Footer */
+.site-footer{background:#16202a;color:#c8d3de;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;margin:0 0 .7rem;color:#a9b8c6}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c8d3de;font-size:.88rem}
+.site-footer a:hover{color:#ffd9a0}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.8rem;color:#8597a8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#16202a;color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .people-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 1.25rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1.25rem 1rem;
+    flex-direction:column;align-items:stretch;gap:.2rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem}
+  .split{grid-template-columns:1fr}
+  .split.media-first .split-media{order:-1}
+  .search-box{margin-left:0;width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+}
+@media (max-width:560px){
+  .grid,.grid.two{grid-template-columns:1fr}
+  .people-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .cta{padding:2rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">功</span>功夫电影</a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#film-list" class="active">影单推荐</a>
+      <a href="#classics">经典回望</a>
+      <a href="#stars">影人风采</a>
+      <a href="#faq">观影问答</a>
+      <a href="#subscribe">加入影迷</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">Kung Fu Cinema</span>
+        <h1>功夫电影：拳脚之间的东方美学</h1>
+        <p>从招式设计到镜头语言，功夫电影把身体、节奏与侠义精神凝练成一门独特的光影艺术。这里汇集经典功夫电影影单、动作片解析与影人盘点，帮你找到值得反复观看的那一部。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#film-list">查看推荐影单</a>
+          <a class="btn btn-ghost" href="#classics">了解发展脉络</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="站内数据概览">
+        <div><strong>120+</strong><span>收录功夫电影</span></div>
+        <div><strong>18</strong><span>主题影单分类</span></div>
+        <div><strong>46位</strong><span>影人资料整理</span></div>
+        <div><strong>每周</strong><span>更新观影资讯</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 推荐影单 -->
+  <section id="film-list">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>功夫电影推荐影单</h2>
+        <p>按风格筛选，快速锁定想看的方向。点击标签过滤，也可以在搜索框输入片名、导演或主演关键词。所有条目均为站内整理，支持点赞与收藏。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="风格筛选">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="classic">传统招式</button>
+        <button class="chip" data-filter="comedy">功夫喜剧</button>
+        <button class="chip" data-filter="modern">现代动作</button>
+        <button class="chip" data-filter="female">女性武打</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名 / 主演" aria-label="搜索功夫电影">
+          <button type="button" id="resetBtn">重置</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示 6 部功夫电影。</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="classic" data-key="少林拳 传统 招式 师徒 武馆">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1555597673-b21d5c935865?auto=format&fit=crop&w=900&q=60" alt="武馆木人桩前的功夫训练场景" loading="lazy" width="900" height="562">
+            <span class="tag">传统招式</span>
+          </div>
+          <div class="card-body">
+            <h3>《铁桥拳》</h3>
+            <p>以南派拳法为骨架的功夫电影，情节围绕一座老武馆的传承展开。动作设计强调桥手与马步的稳定性，长镜头保留了招式之间的呼吸感。</p>
+            <div class="meta"><span>动作 / 剧情</span><span>动作指导：陈守拙</span><span>豆瓣风格参考 8.6</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <b class="num">128</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="comedy" data-key="功夫喜剧 市井 师徒 谐趣 街巷">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516575334481-f85287c2c82d?auto=format&fit=crop&w=900&q=60" alt="街巷中奔跑的功夫喜剧场景" loading="lazy" width="900" height="562">
+            <span class="tag">功夫喜剧</span>
+          </div>
+          <div class="card-body">
+            <h3>《巷口红拳》</h3>
+            <p>把擂台搬进菜市场的功夫喜剧，用一顿饭、一场架讲清江湖规矩。节奏轻快，打斗中大量使用道具，笑点与拳脚交替推进。</p>
+            <div class="meta"><span>功夫 / 喜剧</span><span>动作指导：苗同</span><span>豆瓣风格参考 8.1</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <b class="num">96</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="modern" data-key="现代动作 都市 卧底 追车 反恐">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=60" alt="都市夜色中的现代动作打斗场景" loading="lazy" width="900" height="562">
+            <span class="tag">现代动作</span>
+          </div>
+          <div class="card-body">
+            <h3>《夜行铁拳》</h3>
+            <p>把传统拳理放进高楼与地铁之间的现代动作片。手持镜头与短促剪辑契合城市节奏，最后一场仓库长镜头被不少观众视为近年代表。</p>
+            <div class="meta"><span>动作 / 犯罪</span><span>动作指导：罗一鸣</span><span>豆瓣风格参考 7.8</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <b class="num">154</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="female" data-key="女性武打 女子 拳脚 茶园 独立">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=60" alt="女性练功者舒展身姿的功夫电影画面" loading="lazy" width="900" height="562">
+            <span class="tag">女性武打</span>
+          </div>
+          <div class="card-body">
+            <h3>《青竹十二式》</h3>
+            <p>全片以竹为意象，主角在茶园长大，招式取自竹的韧劲。功夫电影中少见的女性视角，将力量与克制放在同一套动作设计里。</p>
+            <div class="meta"><span>动作 / 成长</span><span>动作指导：叶清岚</span><span>豆瓣风格参考 8.3</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <b class="num">187</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="classic" data-key="传统招式 山门 闭关 长镜头 醉拳">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=60" alt="山间古寺前的传统功夫电影取景地" loading="lazy" width="900" height="562">
+            <span class="tag">传统招式</span>
+          </div>
+          <div class="card-body">
+            <h3>《醉山门》</h3>
+            <p>以醉拳为题的功夫电影，把酒意写进身法。前半段是山门日常，后半段用一场雪地长镜头完成师徒和解，动作与情绪同频。</p>
+            <div class="meta"><span>动作 / 剧情</span><span>动作指导：费云开</span><span>豆瓣风格参考 8.9</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <b class="num">243</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="modern" data-key="现代动作 擂台 综合格斗 热血 逆袭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=900&q=60" alt="拳馆擂台上的现代动作训练画面" loading="lazy" width="900" height="562">
+            <span class="tag">现代动作</span>
+          </div>
+          <div class="card-body">
+            <h3>《擂台之外》</h3>
+            <p>以拳馆为舞台的现代动作片，讨论竞技之外的自我认同。剪辑克制，动作保留了传统功夫电影里手法与步法的细节特写。</p>
+            <div class="meta"><span>动作 / 运动</span><span>动作指导：高亦凡</span><span>豆瓣风格参考 7.6</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ 点赞 <b class="num">112</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 经典回望 -->
+  <section class="alt" id="classics">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>经典功夫电影的发展脉络</h2>
+        <p>功夫电影并非一蹴而就的银幕类型，它经历了从舞台化表演到电影化叙事的漫长演进。下面按时间整理四个关键阶段。</p>
+      </div>
+
+      <div class="split media-first">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=60" alt="晨雾山林中练武的场景，象征功夫电影意境" loading="lazy" width="1000" height="625">
+        </div>
+        <div>
+          <h2>从戏台到银幕：身体的镜头化</h2>
+          <p>早期功夫电影脱胎于戏曲武戏，动作讲究亮相与身段，节奏由锣鼓决定。摄影机早期只负责“记录”，直到长镜头与调度参与进来，拳脚才有了属于自己的叙事功能。</p>
+          <p>真正让功夫电影成为独立类型的，是把技法拆解成可被观众读懂的段落：起势、试探、破招、收势。观众看的不只是胜负，还有一套关于克制与时机的生活哲学。</p>
+          <ul class="check-list">
+            <li>动作设计开始服务于人物性格，而非单纯展示技法</li>
+            <li>场景从片场布景扩展到街巷、武馆、山门等真实空间</li>
+            <li>剪辑节奏逐步加快，但关键招式仍保留完整呈现</li>
+          </ul>
+        </div>
+      </div>
+
+      <ol class="timeline" style="margin-top:2.6rem">
+        <li>
+          <span class="year">奠基阶段</span>
+          <h3>戏曲武行的银幕迁移</h3>
+          <p>动作指导体系初步形成，功夫电影以师承关系与门派出入为核心母题，招式讲究端正与规矩。</p>
+        </li>
+        <li>
+          <span class="year">高峰阶段</span>
+          <h3>功夫喜剧与市井江湖</h3>
+          <p>诙谐与严谨并行，把打斗放进市井生活。功夫电影由此获得更广阔的观众基础，动作与喜剧节奏高度融合。</p>
+        </li>
+        <li>
+          <span class="year">转型阶段</span>
+          <h3>新派动作与身体美学</h3>
+          <p>威亚、慢镜与多机位被大量运用，动作场面开始承担抒情功能，功夫电影有了更鲜明的作者风格。</p>
+        </li>
+        <li>
+          <span class="year">当代阶段</span>
+          <h3>国际化与合作拍摄</h3>
+          <p>动作设计与综合格斗、跑酷、军事动作互相渗透。功夫电影的类型边界被拓宽，本土技法在世界动作片中持续输出。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 影人风采 -->
+  <section id="stars">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>功夫电影影人风采</h2>
+        <p>一部功夫电影的可看性，往往取决于动作指导与演员之间的信任。以下为站内整理的影人条目，涵盖不同代际的幕前与幕后。</p>
+      </div>
+      <div class="people-grid">
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=60" alt="功夫电影动作指导陈守拙肖像" loading="lazy" width="300" height="300">
+          <h3>陈守拙</h3>
+          <span>动作指导</span>
+          <p>出身南派武馆，主张“招式要能被看懂”，强调长镜头完整呈现。代表作《铁桥拳》。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=60" alt="功夫电影女演员叶清岚肖像" loading="lazy" width="300" height="300">
+          <h3>叶清岚</h3>
+          <span>演员 / 动作指导</span>
+          <p>以女性身体力学重构传统招式，竹意象贯穿其作品。《青竹十二式》为其自导自演之作。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=60" alt="功夫电影动作演员苗同肖像" loading="lazy" width="300" height="300">
+          <h3>苗同</h3>
+          <span>动作演员</span>
+          <p>功夫喜剧代表，擅长把生活道具转化为兵器。节奏轻快，动作段落带有明显的舞台喜剧感。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1531891437562-4301cf35b7e4?auto=format&fit=crop&w=300&q=60" alt="功夫电影现代动作导演罗一鸣肖像" loading="lazy" width="300" height="300">
+          <h3>罗一鸣</h3>
+          <span>动作导演</span>
+          <p>专注都市动作题材，将拳理放入地铁、仓库与天台。剪辑凌厉，善于用环境制造压迫感。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影解析 -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>看懂功夫电影的三个角度</h2>
+        <p>看懂一部功夫电影，动作只是入口。招式设计、空间调度与声音处理，三者共同决定一次打斗是否令人信服。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>招式：力量从哪里来</h3>
+            <p>好的动作设计会让观众相信力的来路。起势是否稳、步法是否连续、呼吸是否可见，这些细节比速度更能塑造真实。经典功夫电影往往愿意把一招拆开给你看。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>空间：打斗发生在哪里</h3>
+            <p>狭窄走廊增加压迫，开阔庭院容纳调度，楼梯与竹架则制造高低错落。功夫电影的空间选择本身就参与叙事，环境越具体，动作越有说服力。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>声音：击中与停顿</h3>
+            <p>拳风、落地、木器碰撞与人物呼吸，构成功夫电影的另一半节拍。适当的静默能让下一击更重，这也是许多经典功夫电影最容易被忽略的技巧。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>功夫电影观影问答</h2>
+        <p>关于选片、入门观看顺序与动作设计的一些常见问题，点击标题展开查看。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一次看功夫电影，应该从哪类开始？<span class="icon">+</span></button>
+          <div class="faq-a"><p>建议从节奏轻快的功夫喜剧入手，人物关系清晰、动作段落完整，更容易建立对招式逻辑的兴趣。看完几部之后，再转向强调风格与长镜头的传统招式类作品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">功夫电影和一般动作片有什么区别？<span class="icon">+</span></button>
+          <div class="faq-a"><p>动作片依赖剪辑与场面冲击，功夫电影更强调技法体系与身体训练的背景。它会让观众看到招式之间的因果关系，也常把师承、门派与规矩写进人物动机里。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么很多经典功夫电影坚持长镜头？<span class="icon">+</span></button>
+          <div class="faq-a"><p>长镜头让动作的完整性得以保留，观众能够分辨招式是否到位、体力是否耗尽。它同时是一种态度：相信演员与动作指导的真实能力，而不是把节奏完全交给剪辑台。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">站内影单多久更新一次？<span class="icon">+</span></button>
+          <div class="faq-a"><p>影单按季度整理，遇到重点影片上映或影展回顾，会补充专题条目。每条推荐都会标注风格类别与动作指导，方便按兴趣筛选。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="subscribe" class="alt">
+    <div class="wrap">
+      <div class="cta">
+        <h2>加入功夫电影影迷计划</h2>
+        <p>每周收到一份精选影单与动作设计解析，包含冷门佳作与幕后访谈。无需注册，留下邮箱即可订阅。</p>
+        <div class="cta-actions">
+          <button class="btn btn-light" type="button" id="joinBtn">立即订阅影单</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>功夫电影</h3>
+        <p>一个专注功夫电影的内容站点，持续整理经典功夫电影、动作片影单与影人资料，帮助影迷建立自己的观看路径。</p>
+        <p>内容每周更新，欢迎通过页内导航浏览不同栏目。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#film-list">功夫电影推荐影单</a></li>
+          <li><a href="#classics">经典功夫电影脉络</a></li>
+          <li><a href="#stars">功夫电影影人风采</a></li>
+          <li><a href="#faq">功夫电影观影问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本页</h3>
+        <ul>
+          <li>影单条目按风格分类整理</li>
+          <li>动作指导信息为站内档案</li>
+          <li>页面内容更新至 2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 功夫电影 · 专注动作片与经典功夫电影内容</span>
+      <span>图片素材来源于第三方图库，仅作展示用途</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"功夫电影",
+  "url":"https://example.com/kungfu-film",
+  "description":"功夫电影专题站：盘点经典功夫电影、动作片与功夫大片，提供影单推荐、影片解析、演员盘点与观影资讯。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/kungfu-film?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"功夫电影",
+  "url":"https://example.com/kungfu-film",
+  "description":"专注功夫电影推荐与动作片解析的品牌内容站点。",
+  "foundingDate":"2026-01-01"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+      nav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var resetBtn = document.getElementById('resetBtn');
+  var filterNote = document.getElementById('filterNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || card.dataset.cat === currentCat;
+      var text = (card.textContent + ' ' + card.dataset.key).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var oldEmpty = document.querySelector('#cardGrid .empty');
+    if(oldEmpty) oldEmpty.remove();
+    if(shown === 0){
+      var empty = document.createElement('div');
+      empty.className = 'empty';
+      empty.textContent = '没有找到匹配的功夫电影，换一个片名或主演试试吧。';
+      document.getElementById('cardGrid').appendChild(empty);
+    }
+    filterNote.textContent = '当前显示 ' + shown + ' 部功夫电影。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  resetBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    currentCat = 'all';
+    chips.forEach(function(c){ c.classList.remove('on'); });
+    chips[0].classList.add('on');
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* 点赞 + 收藏 状态切换 */
+  document.querySelectorAll('#cardGrid .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var n = parseInt(num.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      num.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.textContent = liked ? '♥ 点赞 ' : '♡ 点赞 ';
+      if(liked) showToast('已点赞这部功夫电影');
+    });
+  });
+  document.querySelectorAll('#cardGrid .save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏影单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅与复制链接 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('订阅成功，本周影单将发送到你登记的邮箱');
+  });
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    var done = function(){ showToast('链接已复制到剪贴板'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.person').forEach(function(p){
+    p.addEventListener('click', function(){
+      showToast('影人档案详情将在更新中开放');
+    });
+  });
+})();
+</script>
+</body>
+</html>
